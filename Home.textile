@@ -37,7 +37,7 @@ do
     tar xzvf ZendFramework-$version.tar.gz
 
     cd ~/zf-releases
-    ~/tmp/ZendFramework-$version/{*.txt,bin,library,extras/library} . -r
+    cp ~/tmp/ZendFramework-$version/{*.txt,bin,library,extras/library} . -r
     git add .
 
     git commit -m"added ZendFramework-$version release"
